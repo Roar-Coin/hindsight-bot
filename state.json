@@ -5832,9 +5832,47 @@
       "resolved": true,
       "won": true,
       "pnl": 0.27805864509605627
+    },
+    {
+      "token_id": "51486390578430814479515493831909580628202349066206263688007917655545806711400",
+      "market_id": "7411752",
+      "question": "Will Bitcoin reach $61,000 on November 28?",
+      "asset": "BTC",
+      "outcome": "No",
+      "resolution_day": "2026-11-29",
+      "entered_at": "2026-11-28T21:52:55.443273+00:00",
+      "price": 0.981,
+      "midpoint": 0.9775,
+      "cost_cents": 0.34999999999999476,
+      "shares": 25.4841997961264,
+      "notional": 25.0,
+      "dry_run": true,
+      "relaxed_caps": false,
+      "resolved": false,
+      "won": null,
+      "pnl": 0.0
+    },
+    {
+      "token_id": "105830785380674274457824788175230189348271942327005236463684433615283960729768",
+      "market_id": "7411794",
+      "question": "Will Ethereum reach $1,750 on November 28?",
+      "asset": "ETH",
+      "outcome": "No",
+      "resolution_day": "2026-11-29",
+      "entered_at": "2026-11-28T21:52:57.981334+00:00",
+      "price": 0.988,
+      "midpoint": 0.984,
+      "cost_cents": 0.40000000000000036,
+      "shares": 25.303643724696357,
+      "notional": 25.0,
+      "dry_run": true,
+      "relaxed_caps": false,
+      "resolved": false,
+      "won": null,
+      "pnl": 0.0
     }
   ],
   "halted": false,
   "halt_reason": "3 tap p\u00e5 rad (backtestens verste var 2)",
-  "updated": "2026-11-28T14:29:34.536868+00:00"
+  "updated": "2026-11-28T21:52:57.982751+00:00"
 }

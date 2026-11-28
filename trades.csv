@@ -306,3 +306,5 @@ timestamp,mode,asset,outcome,question,resolution_day,best_ask,midpoint,vwap,cost
 2026-11-25T20:08:31.928200+00:00,dry,SOL,No,Will Solana dip to $65 on November 25?,2026-11-26,0.9400,0.9350,0.9400,0.500,26.60,25.00,7335826
 2026-11-26T22:34:06.844250+00:00,dry,BTC,No,"Will Bitcoin reach $63,000 on November 26?",2026-11-27,0.9830,0.9780,0.9830,0.500,25.43,25.00,7363482
 2026-11-27T22:55:06.069606+00:00,dry,BTC,No,"Will Bitcoin reach $63,000 on November 27?",2026-11-28,0.9890,0.9885,0.9890,0.050,25.28,25.00,7386786
+2026-11-28T21:52:55.443273+00:00,dry,BTC,No,"Will Bitcoin reach $61,000 on November 28?",2026-11-29,0.9810,0.9775,0.9810,0.350,25.48,25.00,7411752
+2026-11-28T21:52:57.981334+00:00,dry,ETH,No,"Will Ethereum reach $1,750 on November 28?",2026-11-29,0.9880,0.9840,0.9880,0.400,25.30,25.00,7411794
