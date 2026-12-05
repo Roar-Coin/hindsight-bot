@@ -5965,9 +5965,28 @@
       "resolved": true,
       "won": true,
       "pnl": 0.43234994913530045
+    },
+    {
+      "token_id": "722445451507310184638210319420961568947595822118701260720705139238689046529",
+      "market_id": "7596088",
+      "question": "Will Bitcoin reach $49,000 on December 5?",
+      "asset": "BTC",
+      "outcome": "No",
+      "resolution_day": "2026-12-06",
+      "entered_at": "2026-12-05T20:51:14.237955+00:00",
+      "price": 0.983,
+      "midpoint": 0.9815,
+      "cost_cents": 0.050000000000005596,
+      "shares": 25.4323499491353,
+      "notional": 25.0,
+      "dry_run": true,
+      "relaxed_caps": false,
+      "resolved": false,
+      "won": null,
+      "pnl": 0.0
     }
   ],
   "halted": false,
   "halt_reason": "3 tap p\u00e5 rad (backtestens verste var 2)",
-  "updated": "2026-12-05T12:32:48.067536+00:00"
+  "updated": "2026-12-05T20:51:14.239085+00:00"
 }
