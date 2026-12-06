@@ -5984,9 +5984,47 @@
       "resolved": true,
       "won": true,
       "pnl": 0.43234994913530045
+    },
+    {
+      "token_id": "42567800897187997813367842758537189508887789218141707949768843944835450069485",
+      "market_id": "7581270",
+      "question": "Will Bitcoin reach $52,000 November 30-December 6?",
+      "asset": "BTC",
+      "outcome": "No",
+      "resolution_day": "2026-12-07",
+      "entered_at": "2026-12-06T20:53:30.146743+00:00",
+      "price": 0.974,
+      "midpoint": 0.9724999999999999,
+      "cost_cents": 0.15000000000000568,
+      "shares": 25.66735112936345,
+      "notional": 25.0,
+      "dry_run": true,
+      "relaxed_caps": false,
+      "resolved": false,
+      "won": null,
+      "pnl": 0.0
+    },
+    {
+      "token_id": "97671584495696016708660885114399316460762601787710753258023144131382941462717",
+      "market_id": "7612914",
+      "question": "Will Ethereum dip to $1,300 November 30-December 6?",
+      "asset": "ETH",
+      "outcome": "No",
+      "resolution_day": "2026-12-07",
+      "entered_at": "2026-12-06T20:53:32.568324+00:00",
+      "price": 0.95,
+      "midpoint": 0.945,
+      "cost_cents": 0.5000000000000004,
+      "shares": 26.315789473684212,
+      "notional": 25.0,
+      "dry_run": true,
+      "relaxed_caps": false,
+      "resolved": false,
+      "won": null,
+      "pnl": 0.0
     }
   ],
   "halted": false,
   "halt_reason": "3 tap p\u00e5 rad (backtestens verste var 2)",
-  "updated": "2026-12-06T12:31:42.438667+00:00"
+  "updated": "2026-12-06T20:53:32.569916+00:00"
 }
