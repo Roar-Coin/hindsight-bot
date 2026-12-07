@@ -6000,9 +6000,9 @@
       "notional": 25.0,
       "dry_run": true,
       "relaxed_caps": false,
-      "resolved": false,
-      "won": null,
-      "pnl": 0.0
+      "resolved": true,
+      "won": true,
+      "pnl": 0.6673511293634498
     },
     {
       "token_id": "97671584495696016708660885114399316460762601787710753258023144131382941462717",
@@ -6019,12 +6019,12 @@
       "notional": 25.0,
       "dry_run": true,
       "relaxed_caps": false,
-      "resolved": false,
-      "won": null,
-      "pnl": 0.0
+      "resolved": true,
+      "won": true,
+      "pnl": 1.3157894736842124
     }
   ],
   "halted": false,
   "halt_reason": "3 tap p\u00e5 rad (backtestens verste var 2)",
-  "updated": "2026-12-07T02:51:44.181471+00:00"
+  "updated": "2026-12-07T14:07:35.107493+00:00"
 }
