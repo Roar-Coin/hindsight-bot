@@ -319,3 +319,5 @@ timestamp,mode,asset,outcome,question,resolution_day,best_ask,midpoint,vwap,cost
 2026-12-12T22:40:50.429890+00:00,dry,BTC,No,"Will Bitcoin reach $49,000 on December 12?",2026-12-13,0.9400,0.9350,0.9400,0.500,26.60,25.00,7760837
 2026-12-13T10:14:24.966524+00:00,dry,BTC,No,"Will the price of Bitcoin be between $50,000 and $52,000 on December 13?",2026-12-13,0.9880,0.9795,0.9880,0.842,25.30,25.00,7638256
 2026-12-13T10:14:30.391992+00:00,dry,SOL,Yes,Will the price of Solana be above $55 on December 13?,2026-12-13,0.9870,0.9785,0.9870,0.850,25.33,25.00,7638332
+2026-12-16T07:09:31.771199+00:00,dry,ETH,Yes,"Will the price of Ethereum be above $1,300 on December 16?",2026-12-16,0.9720,0.9700,0.9720,0.161,25.72,25.00,7705651
+2026-12-16T07:09:35.413901+00:00,dry,BTC,Yes,"Will the price of Bitcoin be above $40,000 on December 16?",2026-12-16,0.9840,0.9830,0.9840,0.100,25.41,25.00,7705676
