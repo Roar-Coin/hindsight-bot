@@ -6133,9 +6133,9 @@
       "notional": 25.0,
       "dry_run": true,
       "relaxed_caps": false,
-      "resolved": false,
-      "won": null,
-      "pnl": 0.0
+      "resolved": true,
+      "won": true,
+      "pnl": 0.3292806484295845
     },
     {
       "token_id": "770959288883335422886919066876468855687559755339086733772140258173097345025",
@@ -6152,6 +6152,44 @@
       "notional": 25.0,
       "dry_run": true,
       "relaxed_caps": false,
+      "resolved": true,
+      "won": true,
+      "pnl": 0.3549695740365131
+    },
+    {
+      "token_id": "491836658360564257994277090514183854068868396209047943621254067961131433985",
+      "market_id": "7875475",
+      "question": "Will Bitcoin reach $49,000 on December 17?",
+      "asset": "BTC",
+      "outcome": "No",
+      "resolution_day": "2026-12-18",
+      "entered_at": "2026-12-17T19:16:34.380184+00:00",
+      "price": 0.969,
+      "midpoint": 0.968,
+      "cost_cents": 0.10000000000000009,
+      "shares": 25.79979360165119,
+      "notional": 25.0,
+      "dry_run": true,
+      "relaxed_caps": false,
+      "resolved": false,
+      "won": null,
+      "pnl": 0.0
+    },
+    {
+      "token_id": "538791839476292991216660171582656645221801235289948175842526679793831772161",
+      "market_id": "7875488",
+      "question": "Will Ethereum reach $1,650 on December 17?",
+      "asset": "ETH",
+      "outcome": "No",
+      "resolution_day": "2026-12-18",
+      "entered_at": "2026-12-17T19:16:37.301695+00:00",
+      "price": 0.988,
+      "midpoint": 0.9835,
+      "cost_cents": 0.44999999999999485,
+      "shares": 25.303643724696357,
+      "notional": 25.0,
+      "dry_run": true,
+      "relaxed_caps": false,
       "resolved": false,
       "won": null,
       "pnl": 0.0
@@ -6159,5 +6197,5 @@
   ],
   "halted": false,
   "halt_reason": "3 tap p\u00e5 rad (backtestens verste var 2)",
-  "updated": "2026-12-17T13:42:33.152482+00:00"
+  "updated": "2026-12-17T19:16:37.303566+00:00"
 }
