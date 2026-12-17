@@ -6117,9 +6117,47 @@
       "resolved": true,
       "won": true,
       "pnl": 0.4065040650406502
+    },
+    {
+      "token_id": "1315174385281138692212786360591159313566652467217450634154306951638425797121",
+      "market_id": "7727015",
+      "question": "Will the price of Bitcoin be between $40,000 and $42,000 on December 17?",
+      "asset": "BTC",
+      "outcome": "No",
+      "resolution_day": "2026-12-17",
+      "entered_at": "2026-12-17T06:30:57.590075+00:00",
+      "price": 0.987,
+      "midpoint": 0.985,
+      "cost_cents": 0.20000000000000018,
+      "shares": 25.329280648429584,
+      "notional": 25.0,
+      "dry_run": true,
+      "relaxed_caps": false,
+      "resolved": false,
+      "won": null,
+      "pnl": 0.0
+    },
+    {
+      "token_id": "770959288883335422886919066876468855687559755339086733772140258173097345025",
+      "market_id": "7727022",
+      "question": "Will the price of Ethereum be above $1,500 on December 17?",
+      "asset": "ETH",
+      "outcome": "No",
+      "resolution_day": "2026-12-17",
+      "entered_at": "2026-12-17T06:30:59.789589+00:00",
+      "price": 0.986,
+      "midpoint": 0.982,
+      "cost_cents": 0.39999999999998925,
+      "shares": 25.354969574036513,
+      "notional": 25.0,
+      "dry_run": true,
+      "relaxed_caps": false,
+      "resolved": false,
+      "won": null,
+      "pnl": 0.0
     }
   ],
   "halted": false,
   "halt_reason": "3 tap p\u00e5 rad (backtestens verste var 2)",
-  "updated": "2026-12-17T00:35:25.839754+00:00"
+  "updated": "2026-12-17T06:30:59.791190+00:00"
 }
