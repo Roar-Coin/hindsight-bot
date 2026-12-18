@@ -6171,9 +6171,9 @@
       "notional": 25.0,
       "dry_run": true,
       "relaxed_caps": false,
-      "resolved": false,
-      "won": null,
-      "pnl": 0.0
+      "resolved": true,
+      "won": true,
+      "pnl": 0.7997936016511886
     },
     {
       "token_id": "538791839476292991216660171582656645221801235289948175842526679793831772161",
@@ -6190,6 +6190,44 @@
       "notional": 25.0,
       "dry_run": true,
       "relaxed_caps": false,
+      "resolved": true,
+      "won": true,
+      "pnl": 0.30364372469635725
+    },
+    {
+      "token_id": "957416516533834876769232258553855419952508071420629542092024681740590121473",
+      "market_id": "7747346",
+      "question": "Will the price of Bitcoin be between $40,000 and $42,000 on December 18?",
+      "asset": "BTC",
+      "outcome": "No",
+      "resolution_day": "2026-12-18",
+      "entered_at": "2026-12-18T10:00:49.424836+00:00",
+      "price": 0.978,
+      "midpoint": 0.9775,
+      "cost_cents": 0.04999999999998339,
+      "shares": 25.56237218813906,
+      "notional": 25.0,
+      "dry_run": true,
+      "relaxed_caps": false,
+      "resolved": false,
+      "won": null,
+      "pnl": 0.0
+    },
+    {
+      "token_id": "779049589676942442182136807308768387737939513529167542786496686729981853697",
+      "market_id": "7747358",
+      "question": "Will the price of Ethereum be above $1,500 on December 18?",
+      "asset": "ETH",
+      "outcome": "No",
+      "resolution_day": "2026-12-18",
+      "entered_at": "2026-12-18T10:00:51.642105+00:00",
+      "price": 0.984,
+      "midpoint": 0.9804999999999999,
+      "cost_cents": 0.35000000000000586,
+      "shares": 25.40650406504065,
+      "notional": 25.0,
+      "dry_run": true,
+      "relaxed_caps": false,
       "resolved": false,
       "won": null,
       "pnl": 0.0
@@ -6197,5 +6235,5 @@
   ],
   "halted": false,
   "halt_reason": "3 tap p\u00e5 rad (backtestens verste var 2)",
-  "updated": "2026-12-18T02:41:02.745067+00:00"
+  "updated": "2026-12-18T10:00:51.643419+00:00"
 }
