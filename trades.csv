@@ -327,3 +327,5 @@ timestamp,mode,asset,outcome,question,resolution_day,best_ask,midpoint,vwap,cost
 2026-12-17T19:16:37.301695+00:00,dry,ETH,No,"Will Ethereum reach $1,650 on December 17?",2026-12-18,0.9880,0.9835,0.9880,0.450,25.30,25.00,7875488
 2026-12-18T10:00:49.424836+00:00,dry,BTC,No,"Will the price of Bitcoin be between $40,000 and $42,000 on December 18?",2026-12-18,0.9780,0.9775,0.9780,0.050,25.56,25.00,7747346
 2026-12-18T10:00:51.642105+00:00,dry,ETH,No,"Will the price of Ethereum be above $1,500 on December 18?",2026-12-18,0.9840,0.9805,0.9840,0.350,25.41,25.00,7747358
+2026-12-18T20:47:23.641024+00:00,dry,BTC,No,"Will Bitcoin reach $48,000 on December 18?",2026-12-19,0.9800,0.9795,0.9800,0.050,25.51,25.00,7895390
+2026-12-18T20:47:26.179717+00:00,dry,ETH,No,"Will Ethereum reach $1,600 on December 18?",2026-12-19,0.9780,0.9765,0.9780,0.050,25.56,25.00,7895405
