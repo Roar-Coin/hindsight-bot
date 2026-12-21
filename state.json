@@ -6323,9 +6323,9 @@
       "notional": 25.0,
       "dry_run": true,
       "relaxed_caps": false,
-      "resolved": false,
-      "won": null,
-      "pnl": 0.0
+      "resolved": true,
+      "won": true,
+      "pnl": 0.3292806484295845
     },
     {
       "token_id": "714926782164839703525148562676511262118813619238956685972233618578798018561",
@@ -6342,9 +6342,9 @@
       "notional": 25.0,
       "dry_run": true,
       "relaxed_caps": false,
-      "resolved": false,
-      "won": null,
-      "pnl": 0.0
+      "resolved": true,
+      "won": true,
+      "pnl": 1.0688216892596465
     },
     {
       "token_id": "536709574664102459862619050105872387496373668251868508057795805194242490369",
@@ -6361,6 +6361,44 @@
       "notional": 25.0,
       "dry_run": true,
       "relaxed_caps": false,
+      "resolved": true,
+      "won": true,
+      "pnl": 1.8817204301075243
+    },
+    {
+      "token_id": "755377410953370633670280995747579087549058775615006997015829991358835195905",
+      "market_id": "7957371",
+      "question": "Will Bitcoin reach $47,000 on December 21?",
+      "asset": "BTC",
+      "outcome": "No",
+      "resolution_day": "2026-12-22",
+      "entered_at": "2026-12-21T19:24:23.850403+00:00",
+      "price": 0.97,
+      "midpoint": 0.968,
+      "cost_cents": 0.20000000000000018,
+      "shares": 25.77319587628866,
+      "notional": 25.0,
+      "dry_run": true,
+      "relaxed_caps": false,
+      "resolved": false,
+      "won": null,
+      "pnl": 0.0
+    },
+    {
+      "token_id": "600678042298204279611649635387123130280584418557088255477382396021101821953",
+      "market_id": "7957411",
+      "question": "Will Ethereum reach $1,600 on December 21?",
+      "asset": "ETH",
+      "outcome": "No",
+      "resolution_day": "2026-12-22",
+      "entered_at": "2026-12-21T19:24:26.393571+00:00",
+      "price": 0.989,
+      "midpoint": 0.9855,
+      "cost_cents": 0.34999999999999476,
+      "shares": 25.278058645096056,
+      "notional": 25.0,
+      "dry_run": true,
+      "relaxed_caps": false,
       "resolved": false,
       "won": null,
       "pnl": 0.0
@@ -6368,5 +6406,5 @@
   ],
   "halted": false,
   "halt_reason": "3 tap p\u00e5 rad (backtestens verste var 2)",
-  "updated": "2026-12-21T09:34:38.775399+00:00"
+  "updated": "2026-12-21T19:24:26.395102+00:00"
 }

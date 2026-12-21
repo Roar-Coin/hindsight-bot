@@ -334,3 +334,5 @@ timestamp,mode,asset,outcome,question,resolution_day,best_ask,midpoint,vwap,cost
 2026-12-20T22:45:20.450550+00:00,dry,ETH,No,"Will Ethereum dip to $1,400 December 14-20?",2026-12-21,0.9870,0.9840,0.9870,0.300,25.33,25.00,7883005
 2026-12-20T22:45:20.668975+00:00,dry,BTC,No,"Will Bitcoin dip to $44,000 December 14-20?",2026-12-21,0.9590,0.9585,0.9590,0.050,26.07,25.00,7906392
 2026-12-21T09:34:38.773517+00:00,dry,XRP,Down,XRP Up or Down on December 21?,2026-12-21,0.9300,0.9250,0.9300,0.500,26.88,25.00,7926654
+2026-12-21T19:24:23.850403+00:00,dry,BTC,No,"Will Bitcoin reach $47,000 on December 21?",2026-12-22,0.9700,0.9680,0.9700,0.200,25.77,25.00,7957371
+2026-12-21T19:24:26.393571+00:00,dry,ETH,No,"Will Ethereum reach $1,600 on December 21?",2026-12-22,0.9890,0.9855,0.9890,0.350,25.28,25.00,7957411
