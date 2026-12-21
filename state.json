@@ -6345,9 +6345,28 @@
       "resolved": false,
       "won": null,
       "pnl": 0.0
+    },
+    {
+      "token_id": "536709574664102459862619050105872387496373668251868508057795805194242490369",
+      "market_id": "7926654",
+      "question": "XRP Up or Down on December 21?",
+      "asset": "XRP",
+      "outcome": "Down",
+      "resolution_day": "2026-12-21",
+      "entered_at": "2026-12-21T09:34:38.773517+00:00",
+      "price": 0.93,
+      "midpoint": 0.925,
+      "cost_cents": 0.5000000000000004,
+      "shares": 26.881720430107524,
+      "notional": 25.0,
+      "dry_run": true,
+      "relaxed_caps": false,
+      "resolved": false,
+      "won": null,
+      "pnl": 0.0
     }
   ],
   "halted": false,
   "halt_reason": "3 tap p\u00e5 rad (backtestens verste var 2)",
-  "updated": "2026-12-21T02:34:54.484389+00:00"
+  "updated": "2026-12-21T09:34:38.775399+00:00"
 }
