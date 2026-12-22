@@ -336,3 +336,6 @@ timestamp,mode,asset,outcome,question,resolution_day,best_ask,midpoint,vwap,cost
 2026-12-21T09:34:38.773517+00:00,dry,XRP,Down,XRP Up or Down on December 21?,2026-12-21,0.9300,0.9250,0.9300,0.500,26.88,25.00,7926654
 2026-12-21T19:24:23.850403+00:00,dry,BTC,No,"Will Bitcoin reach $47,000 on December 21?",2026-12-22,0.9700,0.9680,0.9700,0.200,25.77,25.00,7957371
 2026-12-21T19:24:26.393571+00:00,dry,ETH,No,"Will Ethereum reach $1,600 on December 21?",2026-12-22,0.9890,0.9855,0.9890,0.350,25.28,25.00,7957411
+2026-12-22T09:29:24.236304+00:00,dry,ETH,Yes,"Will the price of Ethereum be above $1,400 on December 22?",2026-12-22,0.9680,0.9650,0.9680,0.300,25.83,25.00,7837732
+2026-12-22T09:29:25.151441+00:00,dry,BTC,No,"Will the price of Bitcoin be between $48,000 and $50,000 on December 22?",2026-12-22,0.9760,0.9735,0.9760,0.250,25.61,25.00,7837737
+2026-12-22T09:29:34.546402+00:00,dry,XRP,No,Will the price of XRP be between $0.60 and $0.70 on December 22?,2026-12-22,0.9890,0.9865,0.9890,0.211,25.28,25.00,7837860
