@@ -6516,9 +6516,28 @@
       "resolved": true,
       "won": true,
       "pnl": 0.30364372469635725
+    },
+    {
+      "token_id": "598721979056047358050934200665687660835954896246930788553868483053385416705",
+      "market_id": "8019721",
+      "question": "Will Bitcoin reach $52,000 on December 24?",
+      "asset": "BTC",
+      "outcome": "No",
+      "resolution_day": "2026-12-25",
+      "entered_at": "2026-12-24T19:11:44.278695+00:00",
+      "price": 0.981,
+      "midpoint": 0.9784999999999999,
+      "cost_cents": 0.23925324571757445,
+      "shares": 25.4841997961264,
+      "notional": 25.0,
+      "dry_run": true,
+      "relaxed_caps": false,
+      "resolved": false,
+      "won": null,
+      "pnl": 0.0
     }
   ],
   "halted": false,
   "halt_reason": "3 tap p\u00e5 rad (backtestens verste var 2)",
-  "updated": "2026-12-24T11:54:23.229102+00:00"
+  "updated": "2026-12-24T19:11:44.281004+00:00"
 }
