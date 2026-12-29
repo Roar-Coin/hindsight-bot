@@ -350,3 +350,5 @@ timestamp,mode,asset,outcome,question,resolution_day,best_ask,midpoint,vwap,cost
 2026-12-26T19:40:13.741318+00:00,dry,BTC,No,"Will Bitcoin reach $51,000 on December 26?",2026-12-27,0.9500,0.9450,0.9500,0.500,26.32,25.00,8046443
 2026-12-28T22:56:09.523875+00:00,dry,BTC,No,"Will Bitcoin reach $51,000 on December 28?",2026-12-29,0.9890,0.9880,0.9890,0.100,25.28,25.00,8085120
 2026-12-28T22:56:13.272083+00:00,dry,ETH,No,"Will Ethereum dip to $1,500 on December 28?",2026-12-29,0.9750,0.9690,0.9750,0.516,25.64,25.00,8085212
+2026-12-29T21:30:28.562336+00:00,dry,BTC,No,"Will Bitcoin reach $50,000 on December 29?",2026-12-30,0.9690,0.9665,0.9690,0.211,25.80,25.00,8106967
+2026-12-29T21:30:30.218215+00:00,dry,ETH,No,"Will Ethereum reach $1,600 on December 29?",2026-12-30,0.9640,0.9615,0.9640,0.211,25.93,25.00,8107053
