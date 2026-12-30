@@ -6684,9 +6684,9 @@
       "notional": 25.0,
       "dry_run": true,
       "relaxed_caps": false,
-      "resolved": false,
-      "won": null,
-      "pnl": 0.0
+      "resolved": true,
+      "won": true,
+      "pnl": 0.7997936016511886
     },
     {
       "token_id": "753172885397600030774280636703789370068925517321305779265803713288656125953",
@@ -6703,6 +6703,44 @@
       "notional": 25.0,
       "dry_run": true,
       "relaxed_caps": false,
+      "resolved": true,
+      "won": true,
+      "pnl": 0.9336099585062243
+    },
+    {
+      "token_id": "855214070260543659413815749336677696508989753411400878064437968433779310592",
+      "market_id": "8013532",
+      "question": "Will the price of Ethereum be above $1,500 on December 30?",
+      "asset": "ETH",
+      "outcome": "Yes",
+      "resolution_day": "2026-12-30",
+      "entered_at": "2026-12-30T09:49:06.263650+00:00",
+      "price": 0.987,
+      "midpoint": 0.986,
+      "cost_cents": 0.10000000000000009,
+      "shares": 25.329280648429584,
+      "notional": 25.0,
+      "dry_run": true,
+      "relaxed_caps": false,
+      "resolved": false,
+      "won": null,
+      "pnl": 0.0
+    },
+    {
+      "token_id": "1324788573963176970375769707044833874578662695597852009625037885437917529857",
+      "market_id": "8013537",
+      "question": "Will the price of Bitcoin be between $50,000 and $52,000 on December 30?",
+      "asset": "BTC",
+      "outcome": "No",
+      "resolution_day": "2026-12-30",
+      "entered_at": "2026-12-30T09:49:07.598488+00:00",
+      "price": 0.947,
+      "midpoint": 0.9410000000000001,
+      "cost_cents": 0.5621351459416113,
+      "shares": 26.399155227032736,
+      "notional": 25.0,
+      "dry_run": true,
+      "relaxed_caps": false,
       "resolved": false,
       "won": null,
       "pnl": 0.0
@@ -6710,5 +6748,5 @@
   ],
   "halted": false,
   "halt_reason": "3 tap p\u00e5 rad (backtestens verste var 2)",
-  "updated": "2026-12-30T02:09:31.132593+00:00"
+  "updated": "2026-12-30T09:49:07.600605+00:00"
 }
