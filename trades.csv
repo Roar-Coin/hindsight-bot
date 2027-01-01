@@ -356,3 +356,5 @@ timestamp,mode,asset,outcome,question,resolution_day,best_ask,midpoint,vwap,cost
 2026-12-30T09:49:07.598488+00:00,dry,BTC,No,"Will the price of Bitcoin be between $50,000 and $52,000 on December 30?",2026-12-30,0.9470,0.9410,0.9470,0.562,26.40,25.00,8013537
 2026-12-31T07:12:16.639562+00:00,dry,ETH,No,"Will the price of Ethereum be above $1,700 on December 31?",2026-12-31,0.9380,0.9335,0.9380,0.450,26.65,25.00,8024363
 2026-12-31T07:12:18.219062+00:00,dry,BTC,No,"Will the price of Bitcoin be between $54,000 and $56,000 on December 31?",2026-12-31,0.9840,0.9815,0.9840,0.250,25.41,25.00,8024368
+2027-01-01T20:23:42.428545+00:00,dry,BTC,No,"Will Bitcoin reach $51,000 on January 1?",2027-01-02,0.9880,0.9865,0.9880,0.150,25.30,25.00,8168203
+2027-01-01T20:23:45.877792+00:00,dry,ETH,No,"Will Ethereum reach $1,700 on January 1?",2027-01-02,0.9880,0.9850,0.9880,0.300,25.30,25.00,8168217

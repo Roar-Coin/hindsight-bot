@@ -6782,9 +6782,47 @@
       "resolved": true,
       "won": true,
       "pnl": 0.4065040650406502
+    },
+    {
+      "token_id": "872816400923917393972693305477378865747662615937628573269382471364399595521",
+      "market_id": "8168203",
+      "question": "Will Bitcoin reach $51,000 on January 1?",
+      "asset": "BTC",
+      "outcome": "No",
+      "resolution_day": "2027-01-02",
+      "entered_at": "2027-01-01T20:23:42.428545+00:00",
+      "price": 0.988,
+      "midpoint": 0.9864999999999999,
+      "cost_cents": 0.15000000000000568,
+      "shares": 25.303643724696357,
+      "notional": 25.0,
+      "dry_run": true,
+      "relaxed_caps": false,
+      "resolved": false,
+      "won": null,
+      "pnl": 0.0
+    },
+    {
+      "token_id": "892988350976056996758204696219832467252451693378423169598075115499851612161",
+      "market_id": "8168217",
+      "question": "Will Ethereum reach $1,700 on January 1?",
+      "asset": "ETH",
+      "outcome": "No",
+      "resolution_day": "2027-01-02",
+      "entered_at": "2027-01-01T20:23:45.877792+00:00",
+      "price": 0.988,
+      "midpoint": 0.985,
+      "cost_cents": 0.30000000000000027,
+      "shares": 25.303643724696357,
+      "notional": 25.0,
+      "dry_run": true,
+      "relaxed_caps": false,
+      "resolved": false,
+      "won": null,
+      "pnl": 0.0
     }
   ],
   "halted": false,
   "halt_reason": "3 tap p\u00e5 rad (backtestens verste var 2)",
-  "updated": "2027-01-01T11:46:04.526517+00:00"
+  "updated": "2027-01-01T20:23:45.879384+00:00"
 }
